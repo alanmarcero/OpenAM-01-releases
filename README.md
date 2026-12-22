@@ -17,7 +17,7 @@ All plugins in this collection are in beta. The Windows build is the main releas
 - SH-01A voice engine per note: VCO (64' to 2', LFO MOD, manual/LFO/ENV pulse width), Source Mixer (pulse, sawtooth, sub-oscillator, noise), self-oscillating 4-pole VCF, per-voice 12 dB/oct Butterworth high-pass filter (20 Hz to 4 kHz), VCA on envelope or gate, ADSR (`GATE+TRIG`, `GATE`, `LFO`), and 6-waveform LFO.
 - Assign modes: MONO, UNISON, POLY (4 to 24 voices in steps of 4), and CHORD (up to 4 voices).
 - Dedicated UNISON section with 2 to 24 voices, live detune (0 to 50 cents), MONO/POLY unison mode, and constant-power stereo pan spread (0 to 100%).
-- Portamento, dual pitch/mod ribbons, SH-101-inspired 32-key onscreen keyboard (F2-C5) with spring-return PITCH and latching MOD wheels, arpeggiator, 100-step sequencer (host sync or internal tempo), grey/red/blue panel themes in MENU, and right-click Lock Param, MIDI CC Assignment, and Value submenus.
+- Portamento, dual pitch/mod ribbons, 32-key onscreen keyboard (F2-C5) with spring-return PITCH and latching MOD wheels, arpeggiator, 100-step sequencer (host sync or internal tempo), grey/red/blue panel themes in MENU, and right-click Lock Param, MIDI CC Assignment, and Value submenus.
 - Pre-loaded with Alan Marcero's 64-patch SH-01A factory bank (slots 1-1 through 8-8), plus `.PRM` and SH-01A backup `.zip` import/export.
 
 ## Screenshots

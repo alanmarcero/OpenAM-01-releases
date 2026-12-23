@@ -12,7 +12,7 @@ All plugins in this collection are in beta. The Windows build is the main releas
 
 ## Features
 
-- SH-01A voice engine per note: VCO (64' to 2', LFO MOD, manual/LFO/ENV pulse width), Source Mixer (pulse, sawtooth, sub-oscillator, noise), self-oscillating 4-pole VCF, per-voice 12 dB/oct Butterworth high-pass filter (20 Hz to 4 kHz), VCA on envelope or gate, ADSR (`GATE+TRIG`, `GATE`, `LFO`), and 6-waveform LFO.
+- SH-01A voice engine per note: VCO (64' to 2', LFO MOD, manual/LFO/ENV pulse width), Source Mixer (pulse, sawtooth, sub-oscillator, noise), self-oscillating 4-pole VCF, per-voice 12 dB/oct Butterworth high-pass filter (20 Hz to 4 kHz), VCA on envelope or gate with smooth exponential release tapered continuously to silence, ADSR (`GATE+TRIG`, `GATE`, `LFO`), and 6-waveform LFO.
 - Assign modes: MONO, UNISON, POLY (4 to 24 voices in steps of 4), and CHORD (up to 4 voices).
 - Dedicated UNISON section with front-panel `POLY` and `ANALOG` buttons/LEDs, 2 to 24 voices, live detune (0 to 50 cents), MONO/POLY unison mode, constant-power stereo pan spread (0 to 100%), and `Analog (60% detune)` default Unison Model (`Analog 60%` / `Analog Full` / `Classic`, plus right-click `Body` & `Vintage` presets).
 - Portamento, dual pitch/mod ribbons, 32-key onscreen keyboard (F2-C5) with spring-return PITCH and latching MOD wheels, arpeggiator, 100-step sequencer (host sync or internal tempo), grey/red/blue panel themes in MENU, and right-click Lock Param, MIDI CC Assignment, and Value submenus.
